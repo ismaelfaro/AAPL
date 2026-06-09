@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aapl"
+version = "0.1.0"
+description = "Agentic APL — a terse glyph notation for interconnecting AI agents, passing messages, and validating logic, compiled to Google ADK."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AAPL contributors" }]
+keywords = ["agents", "apl", "google-adk", "multi-agent", "orchestration"]
+dependencies = []
+
+[project.optional-dependencies]
+adk = ["google-adk>=2.0"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+aapl = "aapl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aapl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

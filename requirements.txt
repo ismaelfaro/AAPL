@@ -1,0 +1,4 @@
+# Core AAPL has zero runtime dependencies.
+# These are needed for the Google ADK back-end and the test suite.
+google-adk>=2.0
+pytest>=7
